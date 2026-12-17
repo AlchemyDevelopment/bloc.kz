@@ -383,7 +383,7 @@ function communityPage(){
   const key=location.hash.slice(1);
   const separate=['features','voting'].includes(key);
   document.body.classList.toggle('community-page',separate);
-  document.querySelectorAll('.destination').forEach(page=>page.hidden=page.id!==key);
+  document.querySelectorAll('.destination').forEach(page=>page.hidden=separate?page.id!==key:page.id!=='voting');
   document.title=(separate?key[0].toUpperCase()+key.slice(1):'Server Store')+' | BlockBusterMC';
   document.querySelectorAll('.nav nav a').forEach(a=>a.classList.toggle('current',a.hash==='#'+key && separate));
   if(separate||!key)window.scrollTo({top:0,behavior:'instant'});
