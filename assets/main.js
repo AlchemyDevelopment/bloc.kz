@@ -4,8 +4,8 @@ const SITE = {
   bedrockPort: 19132,
   store: "https://shop.bloc.kz",
   map: "https://map.bloc.kz",
-  discord: "https://discord.gg/Mrrwe8XQmT",
-  discordInvite: "Mrrwe8XQmT",
+  discord: "https://discord.gg/blockbustermc",
+  discordInvite: "blockbustermc",
 };
 
 function header() {
