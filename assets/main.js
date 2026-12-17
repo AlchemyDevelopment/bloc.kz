@@ -4,7 +4,8 @@ const SITE = {
   bedrockPort: 19132,
   store: "https://shop.bloc.kz",
   map: "https://map.bloc.kz",
-  discord: "https://discord.gg/blockbustermc",
+  discord: "https://discord.gg/Mrrwe8XQmT",
+  discordInvite: "Mrrwe8XQmT",
 };
 
 function header() {
@@ -13,8 +14,26 @@ function header() {
     `<a href="${href}"${key === page ? ' class="active"' : ""}>${label}</a>`;
   const ext = (href, label) => `<a class="ext" href="${href}" target="_blank" rel="noopener">${label}</a>`;
   return `
+  <div class="banner">
+    <div class="wrap banner-row">
+      <button class="widget" data-copy-ip title="Click to copy">
+        <span class="widget-icon">⛏</span>
+        <span class="widget-text">
+          <strong>${SITE.ip.toUpperCase()}</strong>
+          <small data-players>Click to copy IP</small>
+        </span>
+      </button>
+      <a class="banner-logo" href="./"><img src="assets/img/logo.png" alt="BlockBuster SMP"></a>
+      <a class="widget right" href="${SITE.discord}" target="_blank" rel="noopener">
+        <span class="widget-text">
+          <strong>JOIN OUR DISCORD</strong>
+          <small data-discord>Click to join</small>
+        </span>
+        <span class="widget-icon discord">💬</span>
+      </a>
+    </div>
+  </div>
   <div class="wrap">
-    <a class="brand" href="./"><img src="assets/img/logo.png" alt="BlockBuster SMP"></a>
     <nav class="nav">
       ${link("./", "Home", "index")}
       ${link("vote.html", "Vote", "vote")}
@@ -23,6 +42,38 @@ function header() {
       ${ext(SITE.map, "Map")}
       ${ext(SITE.discord, "Discord")}
     </nav>
+  </div>`;
+}
+
+function sidebar() {
+  return `
+  <div class="module">
+    <div class="module-head">Server Status</div>
+    <div class="module-body">
+      <div class="status" data-status><span class="dot"></span><span class="status-text">Checking server…</span></div>
+      <button class="btn block" data-copy-ip>Copy ${SITE.ip}</button>
+    </div>
+  </div>
+  <div class="module">
+    <div class="module-head">Vote Party</div>
+    <div class="module-body">
+      <p class="muted">Vote every day for rewards. Every vote counts toward the next vote party.</p>
+      <a class="btn block" href="vote.html">Vote now</a>
+    </div>
+  </div>
+  <div class="module">
+    <div class="module-head">Discord</div>
+    <div class="module-body">
+      <p class="muted" data-discord-long>Chat with the community, get support and see announcements.</p>
+      <a class="btn block discord" href="${SITE.discord}" target="_blank" rel="noopener">Join the Discord</a>
+    </div>
+  </div>
+  <div class="module">
+    <div class="module-head">Support the Server</div>
+    <div class="module-body">
+      <p class="muted">Ranks, keys and cosmetics in the store help keep the server running.</p>
+      <a class="btn block secondary" href="${SITE.store}" target="_blank" rel="noopener">Visit the store</a>
+    </div>
   </div>`;
 }
 
@@ -56,30 +107,44 @@ async function copyIp() {
   }
 }
 
+async function loadDiscord() {
+  try {
+    const r = await fetch(`https://discord.com/api/v10/invites/${SITE.discordInvite}?with_counts=true`);
+    const d = await r.json();
+    if (!d.approximate_presence_count) return;
+    document.querySelectorAll("[data-discord]").forEach((e) => (e.textContent = `${d.approximate_presence_count} members online`));
+    document.querySelectorAll("[data-discord-long]").forEach(
+      (e) => (e.textContent = `${d.approximate_member_count} members, ${d.approximate_presence_count} online now. Chat, get support and see announcements.`));
+  } catch { /* keep the default text */ }
+}
+
 async function loadStatus() {
-  const el = document.querySelector("[data-status]");
-  if (!el) return;
-  const dot = el.querySelector(".dot");
-  const text = el.querySelector(".status-text");
+  const els = document.querySelectorAll("[data-status]");
+  const set = (cls, msg) => els.forEach((el) => {
+    el.querySelector(".dot").className = "dot " + cls;
+    el.querySelector(".status-text").textContent = msg;
+  });
   try {
     const r = await fetch(`https://api.mcsrvstat.us/3/${SITE.ip}`);
     const d = await r.json();
     if (d.online) {
-      dot.className = "dot on";
       const n = d.players?.online ?? 0;
-      text.textContent = `Online · ${n} player${n === 1 ? "" : "s"} playing`;
+      const players = `${n} player${n === 1 ? "" : "s"}`;
+      set("on", `Online · ${players} playing`);
+      document.querySelectorAll("[data-players]").forEach((e) => (e.textContent = `${players} online`));
     } else {
-      dot.className = "dot off";
-      text.textContent = "Offline right now";
+      set("off", "Offline right now");
     }
   } catch {
-    text.textContent = "Status unavailable";
+    set("", "Status unavailable");
   }
 }
 
 document.addEventListener("DOMContentLoaded", () => {
   const h = document.querySelector(".site-header");
   if (h) h.innerHTML = header();
+  const s = document.querySelector(".sidebar");
+  if (s) s.innerHTML = sidebar();
   const f = document.querySelector(".site-footer");
   if (f) f.innerHTML = footer();
   document.querySelectorAll("[data-copy-ip]").forEach((b) => b.addEventListener("click", copyIp));
@@ -87,4 +152,5 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("[data-port]").forEach((e) => (e.textContent = SITE.bedrockPort));
   document.querySelectorAll("[data-link]").forEach((a) => (a.href = SITE[a.dataset.link]));
   loadStatus();
+  loadDiscord();
 });

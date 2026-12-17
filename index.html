@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BlockBuster SMP · Minecraft Server</title>
   <meta name="description" content="BlockBuster SMP is a Minecraft survival server for Java and Bedrock. Join at play.bloc.kz.">
-  <meta property="og:title" content="BlockBuster SMP">
-  <meta property="og:description" content="Minecraft survival for Java and Bedrock. Join at play.bloc.kz.">
+  <meta property="og:title" content="BlockBuster SMP · Minecraft Server">
+  <meta property="og:description" content="BlockBuster SMP is a Minecraft survival server for Java and Bedrock. Join at play.bloc.kz.">
   <meta property="og:image" content="https://bloc.kz/assets/img/logo.png">
   <link rel="icon" href="assets/img/logo.png">
   <link rel="stylesheet" href="assets/style.css">
@@ -15,47 +15,35 @@
 <body>
   <header class="site-header"></header>
 
-  <main>
-    <section class="hero">
-      <div class="wrap">
-        <img class="hero-logo" src="assets/img/logo.png" alt="BlockBuster SMP">
-        <p class="tagline">Survival with custom items, bosses, jobs, crates and events. Play on Java or Bedrock.</p>
-        <div class="ip-box">
-          <code data-ip>play.bloc.kz</code>
-          <button class="btn" data-copy-ip>Copy IP</button>
-        </div>
-        <div class="status" data-status>
-          <span class="dot"></span><span class="status-text">Checking server…</span>
-        </div>
-        <div class="hero-actions">
-          <a class="btn secondary" href="vote.html">Vote for rewards</a>
-          <a class="btn secondary" data-link="discord" href="#" target="_blank" rel="noopener">Join the Discord</a>
+  <main class="wrap layout">
+    <div class="content">
+      <div class="module">
+        <div class="module-head">Welcome to BlockBuster SMP</div>
+        <div class="module-body">
+          <p>Survival with custom items, bosses, jobs, crates and events, on Java and Bedrock. Jump in at <strong data-ip>play.bloc.kz</strong>.</p>
+          <div class="status big" data-status><span class="dot"></span><span class="status-text">Checking server…</span></div>
+          <div class="actions">
+            <button class="btn" data-copy-ip>Copy server IP</button>
+            <a class="btn secondary" href="vote.html">Vote for rewards</a>
+          </div>
         </div>
       </div>
-    </section>
 
-    <section>
-      <div class="wrap">
-        <div class="section-head">
-          <h2>What's on the server</h2>
-          <p>A survival world with plenty to do once you've settled in.</p>
-        </div>
-        <div class="grid">
-          <div class="card"><div class="icon">⚔️</div><h3>Custom gear</h3><p>Armor sets, weapons and enchantments you won't find in vanilla.</p></div>
-          <div class="card"><div class="icon">🐷</div><h3>Bosses &amp; events</h3><p>Fight bosses with other players and take part in regular events.</p></div>
-          <div class="card"><div class="icon">⛏️</div><h3>Jobs &amp; levels</h3><p>Earn money from jobs and level up for perks and rewards.</p></div>
-          <div class="card"><div class="icon">🎁</div><h3>Crates &amp; cosmetics</h3><p>Open crates, collect cosmetics and customize your look.</p></div>
+      <div class="module">
+        <div class="module-head">What's on the server</div>
+        <div class="module-body">
+          <div class="grid">
+            <div class="card"><div class="icon">⚔️</div><h3>Custom gear</h3><p>Armor sets, weapons and enchantments you won't find in vanilla.</p></div>
+            <div class="card"><div class="icon">🐷</div><h3>Bosses &amp; events</h3><p>Fight bosses with other players and take part in regular events.</p></div>
+            <div class="card"><div class="icon">⛏️</div><h3>Jobs &amp; levels</h3><p>Earn money from jobs and level up for perks and rewards.</p></div>
+            <div class="card"><div class="icon">🎁</div><h3>Crates &amp; cosmetics</h3><p>Open crates, collect cosmetics and customize your look.</p></div>
+          </div>
         </div>
       </div>
-    </section>
 
-    <section class="alt">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>How to join</h2>
-          <p>The same world for both editions.</p>
-        </div>
-        <div class="join-grid">
+      <div class="module">
+        <div class="module-head">How to join</div>
+        <div class="module-body join-grid">
           <div class="card">
             <h3>Java Edition</h3>
             <ol>
@@ -76,7 +64,8 @@
           </div>
         </div>
       </div>
-    </section>
+    </div>
+    <aside class="sidebar"></aside>
   </main>
 
   <footer class="site-footer"></footer>
