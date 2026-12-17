@@ -1,10 +1,10 @@
-# BlockBuster SMP website
+# bloc.kz
 
-Static site for https://bloc.kz, served by GitHub Pages from `main`.
+BlockBusterMC website and store front, designed by Astra. Plain HTML, CSS and JavaScript, served by GitHub Pages from `main`.
 
-- `index.html` home, `vote.html`, `rules.html`, `404.html`
-- Shared header/footer, server IP and links: `assets/main.js` (`SITE`)
-- Styles: `assets/style.css`
-- Live status from api.mcsrvstat.us
+- `index.html`: the page.
+- `preview.css`, `preview.js`: styles and behaviour.
+- `catalog.json`: store items. Prices are placeholders, and the basket is a preview only; nothing is sold here yet.
+- `assets/`: images.
 
-Preview locally: `python -m http.server` in this folder, then open http://localhost:8000
+To preview locally, run `python -m http.server` in this folder and open http://localhost:8000.

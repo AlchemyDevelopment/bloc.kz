@@ -1,73 +1,125 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>BlockBuster SMP · Minecraft Server</title>
-  <meta name="description" content="BlockBuster SMP is a Minecraft survival server for Java and Bedrock. Join at play.bloc.kz.">
-  <meta property="og:title" content="BlockBuster SMP · Minecraft Server">
-  <meta property="og:description" content="BlockBuster SMP is a Minecraft survival server for Java and Bedrock. Join at play.bloc.kz.">
-  <meta property="og:image" content="https://bloc.kz/assets/img/logo.png">
-  <link rel="icon" href="assets/img/logo.png">
-  <link rel="stylesheet" href="assets/style.css">
-  <script src="assets/main.js" defer></script>
-</head>
-<body>
-  <header class="site-header"></header>
-
-  <main class="wrap layout">
-    <div class="content">
-      <div class="module">
-        <div class="module-head">Welcome to BlockBuster SMP</div>
-        <div class="module-body">
-          <p>Survival with custom items, bosses, jobs, crates and events, on Java and Bedrock. Jump in at <strong data-ip>play.bloc.kz</strong>.</p>
-          <div class="status big" data-status><span class="dot"></span><span class="status-text">Checking server…</span></div>
-          <div class="actions">
-            <button class="btn" data-copy-ip>Copy server IP</button>
-            <a class="btn secondary" href="vote.html">Vote for rewards</a>
-          </div>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0D1424"><meta name="description" content="Make your next adventure a blockbuster. Explore the BlockBusterMC store for coins, crate keys and ranks."><title>BlockBusterMC | Server Store</title><link rel="icon" href="assets/server-icon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Karantina:wght@700&family=Permanent+Marker&display=swap"><link rel="stylesheet" href="preview.css"><script defer src="preview.js"></script></head>
+<body><a class="skip" href="#shop">Skip to store</a>
+<header class="nav wrap"><nav aria-label="Main navigation"><a href="#">HOME</a><a href="#shop" data-category="ranks">RANKS</a><a href="#shop" data-category="keys">CRATE KEYS</a><a href="#shop" data-category="coins">COINS</a><a href="#patrons">PATRONS</a><a href="#voting">VOTING</a><a href="#features">FEATURES</a><a class="discord-link" href="https://discord.gg/blockbustermc" target="_blank" rel="noopener">DISCORD ↗</a><a href="#recent">PURCHASES</a><a href="#faq">FAQ</a></nav><div class="nav-actions"><button class="basket-button" data-action="basket" aria-label="Open basket">BASKET <span id="basket-count">0</span></button><button class="account" data-action="username">Enter username</button></div></header>
+<main><section class="home" id="home"><div class="home__backdrop" aria-hidden="true">
+          <svg class="home__ambient" viewBox="0 0 1440 1025" preserveAspectRatio="none" fill="none">
+            <defs>
+              <filter id="home-ambient-blur" x="-375.5" y="-1004" width="2770" height="3024.5" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                <fegaussianblur stdDeviation="500"></fegaussianblur>
+              </filter>
+              <lineargradient id="home-ambient-fade" x1="720" y1="803.174" x2="720" y2="1024" gradientUnits="userSpaceOnUse">
+                <stop stop-color="var(--mask-visible)"></stop>
+                <stop offset="1" stop-color="var(--mask-visible)" stop-opacity="0"></stop>
+              </lineargradient>
+              <mask id="home-ambient-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="1025">
+                <rect width="1440" height="1025" fill="url(#home-ambient-fade)"></rect>
+              </mask>
+            </defs>
+            <g mask="url(#home-ambient-mask)">
+              <path d="M1207.48 -4L1078.66 334.665H1394.5L1142.66 1020.5H817L949.121 672.487H624.5L890.351 -4H1207.48Z" fill="var(--bolt-glow-color)" filter="url(#home-ambient-blur)"></path>
+            </g>
+          </svg>
         </div>
-      </div>
+        <div class="home__stage">
 
-      <div class="module">
-        <div class="module-head">What's on the server</div>
-        <div class="module-body">
-          <div class="grid">
-            <div class="card"><div class="icon">⚔️</div><h3>Custom gear</h3><p>Armor sets, weapons and enchantments you won't find in vanilla.</p></div>
-            <div class="card"><div class="icon">🐷</div><h3>Bosses &amp; events</h3><p>Fight bosses with other players and take part in regular events.</p></div>
-            <div class="card"><div class="icon">⛏️</div><h3>Jobs &amp; levels</h3><p>Earn money from jobs and level up for perks and rewards.</p></div>
-            <div class="card"><div class="icon">🎁</div><h3>Crates &amp; cosmetics</h3><p>Open crates, collect cosmetics and customize your look.</p></div>
-          </div>
-        </div>
-      </div>
+          <div class="home__background" aria-hidden="true">
+            <svg class="home__lightning" preserveAspectRatio="xMidYMid slice" width="1440" height="1025" viewBox="0 0 1440 1025" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+              <defs>
+                <mask id="home-mobile-outline-mask" maskUnits="userSpaceOnUse" x="0" y="-40" width="1440" height="1100" class="svg-alpha-mask">
+                  <rect x="0" y="-40" width="1440" height="1100" fill="url(#paint1_linear_448_2817)"></rect>
+                </mask>
+              </defs>
+              <path class="home__bolt-mobile-outline" d="M1221.53 -11L1098.31 322.665H1414.5L1146.04 1028H789L922.333 688.487H604.5L878.24 -11H1221.53Z" stroke="url(#paint2_linear_448_2817)" stroke-width="1" vector-effect="non-scaling-stroke" stroke-linejoin="miter" mask="url(#home-mobile-outline-mask)"></path>
 
-      <div class="module">
-        <div class="module-head">How to join</div>
-        <div class="module-body join-grid">
-          <div class="card">
-            <h3>Java Edition</h3>
-            <ol>
-              <li>Open Minecraft and click <strong>Multiplayer</strong>.</li>
-              <li>Click <strong>Add Server</strong>.</li>
-              <li>Enter <code data-ip>play.bloc.kz</code> as the address.</li>
-              <li>Join and accept the resource pack.</li>
-            </ol>
-          </div>
-          <div class="card">
-            <h3>Bedrock Edition</h3>
-            <ol>
-              <li>Go to <strong>Play</strong> → <strong>Servers</strong> → <strong>Add Server</strong>.</li>
-              <li>Address: <code data-ip>play.bloc.kz</code></li>
-              <li>Port: <code data-port>19132</code></li>
-              <li>Save and join.</li>
-            </ol>
-          </div>
-        </div>
-      </div>
-    </div>
-    <aside class="sidebar"></aside>
-  </main>
+              <mask id="mask0_448_2817" class="svg-alpha-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="1025">
+                <rect width="1440" height="1025" fill="url(#paint0_linear_448_2817)"></rect>
+              </mask>
 
-  <footer class="site-footer"></footer>
-</body>
-</html>
+              <mask id="mask1_448_2817" class="svg-alpha-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1440" height="1024">
+                <rect width="1440" height="1024" fill="url(#paint1_linear_448_2817)"></rect>
+              </mask>
+              <g mask="url(#mask1_448_2817)">
+                <path class="home__bolt-desktop-outline" d="M1223.19 -15.5L1098.31 322.665H1414.5L1146.04 1028H789L922.333 688.487H604.5L880 -15.5H1223.19Z" stroke="url(#paint2_linear_448_2817)"></path>
+                <path d="M1207.48 -4L1078.66 334.665H1394.5L1142.5 1021H816.836L949.134 672.487H624.5L890.351 -4H1207.48Z" fill="url(#paint3_linear_448_2817)"></path>
+                <g opacity="var(--bolt-image-opacity)">
+                  <mask id="mask2_448_2817" class="svg-alpha-mask" maskUnits="userSpaceOnUse" x="624" y="-4" width="771" height="1025">
+                    <path d="M1207.48 -4L1078.66 334.665H1394.5L1142.5 1021H816.838L949.136 672.487H624.5L890.351 -4H1207.48Z" fill="url(#paint4_linear_448_2817)"></path>
+                  </mask>
+                  <g mask="url(#mask2_448_2817)">
+                    <rect x="176.5" y="-87" width="2432" height="1368" fill="url(#pattern1_448_2817)"></rect>
+                  </g>
+                </g>
+
+              </g>
+              <defs>
+                <pattern id="pattern0_448_2817" patternContentUnits="objectBoundingBox" width="1" height="1">
+                  <use xlink:href="#image0_448_2817" transform="matrix(0.00032954 0 0 0.000462963 -0.132716 0)"></use>
+                </pattern>
+                <pattern id="pattern1_448_2817" patternContentUnits="objectBoundingBox" width="1" height="1">
+                  <use xlink:href="#image0_448_2817" transform="scale(0.000260417 0.000462963)"></use>
+                </pattern>
+                <filter id="filter0_f_448_2817" x="-375.5" y="-1004" width="2770" height="3024.5" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                  <feflood flood-opacity="0" result="BackgroundImageFix"></feflood>
+                  <feblend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"></feblend>
+                  <fegaussianblur stdDeviation="500" result="effect1_foregroundBlur_448_2817"></fegaussianblur>
+                </filter>
+                <lineargradient id="paint0_linear_448_2817" x1="839.5" y1="461.5" x2="46.9999" y2="947" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="var(--mask-visible)"></stop>
+                  <stop offset="1" stop-color="var(--mask-hidden)" stop-opacity="0"></stop>
+                </lineargradient>
+                <lineargradient id="paint1_linear_448_2817" x1="720" y1="803.174" x2="720" y2="1024" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="var(--mask-visible)"></stop>
+                  <stop offset="1" stop-color="var(--mask-hidden)" stop-opacity="0"></stop>
+                </lineargradient>
+                <lineargradient id="paint2_linear_448_2817" x1="1009.5" y1="-29.7295" x2="1009.5" y2="1038.67" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="var(--bolt-color)"></stop>
+                  <stop offset="1" stop-color="var(--bolt-bottom-color)"></stop>
+                </lineargradient>
+                <lineargradient id="paint3_linear_448_2817" x1="1009.5" y1="-4" x2="1009.5" y2="1021" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="var(--bolt-color)"></stop>
+                  <stop offset="1" stop-color="var(--bolt-bottom-color)"></stop>
+                </lineargradient>
+                <lineargradient id="paint4_linear_448_2817" x1="1009.5" y1="-4" x2="1009.5" y2="1021" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="var(--bolt-color)"></stop>
+                  <stop offset="1" stop-color="var(--bolt-bottom-color)"></stop>
+                </lineargradient>
+                
+              </defs>
+            </svg>
+
+          </div>
+          <svg class="home__frame" viewBox="0 0 1440 1025" fill="none" aria-hidden="true">
+            <path d="M70 116H1310L1340 146V712L1310 742H70L40 712V146L70 116Z"></path>
+            <path d="M40 604H1000M70 742V850L100 880H1118M70 770H970M218 116l-26 26v462M235 742l28 28"></path>
+          </svg>
+          <div class="home__content">
+            
+<h1 class="canx-title" aria-label="BlockBuster MC"><span>BLOCK</span><span>BUSTER</span></h1>
+<p class="home__description">Welcome to the BlockBusterMC store. Settle into survival on BlockBuster SMP or build an island above the clouds on SkyRealms. Choose your game mode to browse its store. Join us on Java or Bedrock at <button class="ip" data-action="copy">play.bloc.kz ⧉</button>.</p>
+<div class="home__actions"><a class="home__explore" href="#shop">EXPLORE STORE <span>◢</span></a><a class="home__discord" href="https://discord.gg/blockbustermc" target="_blank" rel="noopener"><svg class="social-icon social-icon--discord" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+                  <path d="M9.00023 5.75C9.41444 5.75 9.75023 5.41421 9.75023 5C9.75023 4.58579 9.41444 4.25 9.00023 4.25V5V5.75ZM8.26221 5.13577L8.07468 4.40959V4.40959L8.26221 5.13577ZM6.00025 6L6.45024 6.60001H6.45024L6.00025 6ZM3.00023 16.5L3.72138 16.294V16.294L3.00023 16.5ZM6.66483 19.6708C7.03532 19.8561 7.48582 19.7059 7.67106 19.3354C7.85631 18.9649 7.70614 18.5144 7.33565 18.3292L7.00024 19L6.66483 19.6708ZM15.0034 4.25C14.5892 4.25 14.2534 4.58579 14.2534 5C14.2534 5.41421 14.5892 5.75 15.0034 5.75V5V4.25ZM18.0034 6L18.4534 5.39999V5.39999L18.0034 6ZM21.0034 16.5L21.7246 16.706V16.706L21.0034 16.5ZM16.668 18.3292C16.2975 18.5144 16.1474 18.9649 16.3326 19.3354C16.5178 19.7059 16.9683 19.8561 17.3388 19.6708L17.0034 19L16.668 18.3292ZM9.36156 6.27836L9.20161 5.54562L9.20161 5.54562L9.36156 6.27836ZM14.6389 6.27836L14.7989 5.54562L14.6389 6.27836ZM15.1915 6.04528L14.5487 5.65886V5.65886L15.1915 6.04528ZM8.80898 6.04528L9.45177 5.65886V5.65886L8.80898 6.04528ZM7.65188 16.197L7.93372 15.502V15.502L7.65188 16.197ZM7.33644 15.2323C6.96611 15.0467 6.51548 15.1965 6.32994 15.5669C6.1444 15.9372 6.2942 16.3878 6.66453 16.5734L7.00049 15.9028L7.33644 15.2323ZM17.3364 16.5734C17.7068 16.3878 17.8566 15.9372 17.671 15.5669C17.4855 15.1965 17.0349 15.0467 16.6645 15.2323L17.0005 15.9028L17.3364 16.5734ZM5.72772 18.3682C5.54248 18.7387 5.69264 19.1892 6.06313 19.3745C6.43361 19.5597 6.88412 19.4095 7.06936 19.0391L6.39854 18.7037L5.72772 18.3682ZM16.9319 19.0403C17.1171 19.4108 17.5676 19.5609 17.9381 19.3757C18.3086 19.1904 18.4587 18.7399 18.2735 18.3694L17.6027 18.7049L16.9319 19.0403ZM9.00023 5V4.25C8.74718 4.25 8.38947 4.3283 8.07468 4.40959L8.26221 5.13577L8.44974 5.86194C8.60046 5.82302 8.73136 5.79333 8.83569 5.77387C8.8877 5.76417 8.92914 5.75775 8.96045 5.75392C8.99388 5.74983 9.00525 5.75 9.00023 5.75V5ZM8.26221 5.13577L8.07468 4.40959C7.65203 4.51874 7.15061 4.67603 6.70506 4.84198C6.29099 4.99621 5.82603 5.19317 5.55026 5.39999L6.00025 6L6.45024 6.60001C6.5298 6.54034 6.79896 6.40767 7.22861 6.24765C7.62679 6.09934 8.07868 5.95777 8.44974 5.86194L8.26221 5.13577ZM6.00025 6L5.55026 5.39999C4.89051 5.89478 4.3579 6.77861 3.93375 7.71893C3.49651 8.68825 3.12419 9.83403 2.83572 10.9719C2.54686 12.1113 2.33682 13.2635 2.23104 14.2522C2.12934 15.2028 2.11015 16.1147 2.27908 16.706L3.00023 16.5L3.72138 16.294C3.64031 16.0102 3.62112 15.3596 3.72253 14.4118C3.81987 13.502 4.01608 12.4199 4.28972 11.3405C4.56375 10.2596 4.91018 9.20229 5.30108 8.3357C5.70506 7.4401 6.10996 6.8552 6.45024 6.60001L6.00025 6ZM3.00023 16.5L2.27908 16.706C2.35317 16.9654 2.51559 17.1678 2.6429 17.3028C2.78169 17.4501 2.94895 17.5895 3.12107 17.7177C3.46618 17.9749 3.8992 18.2371 4.33465 18.4804C5.20458 18.9663 6.18571 19.4313 6.66483 19.6708L7.00024 19L7.33565 18.3292C6.81478 18.0687 5.89613 17.6345 5.06617 17.1709C4.65167 16.9393 4.28472 16.7142 4.01729 16.5149C3.88313 16.415 3.79097 16.3339 3.73439 16.2739C3.66632 16.2017 3.6974 16.2101 3.72138 16.294L3.00023 16.5ZM15.0034 5V5.75C15.002 5.75 15.0385 5.75128 15.1281 5.76671C15.2101 5.78083 15.3139 5.80276 15.4359 5.83237C15.6797 5.89151 15.9736 5.97579 16.2716 6.07266C16.5699 6.1696 16.8622 6.27585 17.1041 6.37726C17.365 6.48658 17.5086 6.56637 17.5534 6.60001L18.0034 6L18.4534 5.39999C18.2483 5.24614 17.9544 5.10719 17.6839 4.99385C17.3946 4.8726 17.062 4.7523 16.7352 4.64611C16.4083 4.53984 16.0772 4.44444 15.7897 4.37467C15.5273 4.31101 15.2287 4.25 15.0034 4.25V5ZM18.0034 6L17.5534 6.60001C17.8937 6.8552 18.2986 7.4401 18.7026 8.3357C19.0935 9.20229 19.4399 10.2596 19.7139 11.3405C19.9876 12.4199 20.1838 13.502 20.2811 14.4118C20.3825 15.3596 20.3634 16.0102 20.2823 16.294L21.0034 16.5L21.7246 16.706C21.8935 16.1147 21.8743 15.2028 21.7726 14.2522C21.6668 13.2635 21.4568 12.1113 21.1679 10.9719C20.8795 9.83403 20.5071 8.68825 20.0699 7.71893C19.6458 6.77861 19.1131 5.89478 18.4534 5.39999L18.0034 6ZM21.0034 16.5L20.2823 16.294C20.3063 16.2101 20.3373 16.2017 20.2693 16.2739C20.2127 16.3339 20.1205 16.415 19.9864 16.5149C19.7189 16.7142 19.352 16.9393 18.9375 17.1709C18.1075 17.6345 17.1889 18.0687 16.668 18.3292L17.0034 19L17.3388 19.6708C17.818 19.4313 18.7991 18.9663 19.669 18.4804C20.1045 18.2371 20.5375 17.9749 20.8826 17.7177C21.0547 17.5895 21.222 17.4501 21.3608 17.3028C21.4881 17.1678 21.6505 16.9654 21.7246 16.706L21.0034 16.5ZM9.36156 6.27836L9.5215 7.01111C10.294 6.84249 11.1283 6.75 12.0002 6.75V6V5.25C11.023 5.25 10.0814 5.35357 9.20161 5.54562L9.36156 6.27836ZM12.0002 6V6.75C12.8722 6.75 13.7065 6.84249 14.479 7.01111L14.6389 6.27836L14.7989 5.54562C13.9191 5.35357 12.9775 5.25 12.0002 5.25V6ZM14.6389 6.27836L14.479 7.01111C14.9944 7.12362 15.5478 6.90836 15.8343 6.4317L15.1915 6.04528L14.5487 5.65886C14.6081 5.56004 14.7142 5.52713 14.7989 5.54562L14.6389 6.27836ZM9.36156 6.27836L9.20161 5.54562C9.28633 5.52713 9.39236 5.56005 9.45177 5.65886L8.80898 6.04528L8.16619 6.4317C8.45273 6.90836 9.00607 7.12362 9.52151 7.01111L9.36156 6.27836ZM8.80898 6.04528L9.45177 5.65886L8.905 4.74935L8.26221 5.13577L7.61942 5.52219L8.16619 6.4317L8.80898 6.04528ZM15.1915 6.04528L15.8343 6.4317L16.3815 5.52148L15.7387 5.13506L15.0959 4.74864L14.5487 5.65886L15.1915 6.04528ZM12.0005 16.9995V16.2495C10.4864 16.2495 9.08963 15.9707 7.93372 15.502L7.65188 16.197L7.37003 16.892C8.71789 17.4386 10.3076 17.7495 12.0005 17.7495V16.9995ZM7.65188 16.197L7.93372 15.502C7.72626 15.4178 7.52696 15.3277 7.33644 15.2323L7.00049 15.9028L6.66453 16.5734C6.89163 16.6872 7.1271 16.7935 7.37003 16.892L7.65188 16.197ZM17.0005 15.9028L16.6645 15.2323C16.4739 15.3278 16.2745 15.4179 16.067 15.5021L16.3488 16.1971L16.6306 16.8921C16.8737 16.7936 17.1092 16.6872 17.3364 16.5734L17.0005 15.9028ZM16.3488 16.1971L16.067 15.5021C14.9111 15.9707 13.5144 16.2495 12.0005 16.2495V16.9995V17.7495C13.6932 17.7495 15.2828 17.4386 16.6306 16.8921L16.3488 16.1971ZM6.39854 18.7037L7.06936 19.0391L8.3227 16.5324L7.65188 16.197L6.98106 15.8616L5.72772 18.3682L6.39854 18.7037ZM17.6027 18.7049L18.2735 18.3694L17.0196 15.8617L16.3488 16.1971L15.678 16.5325L16.9319 19.0403L17.6027 18.7049ZM16.0002 12.25H15.2502V13V13.75C16.0787 13.75 16.7502 13.0784 16.7502 12.25H16.0002ZM15.2502 13V12.25H14.5002H13.7502C13.7502 13.0784 14.4218 13.75 15.2502 13.75V13ZM14.5002 12.25H15.2502V11.5V10.75C14.4218 10.75 13.7502 11.4216 13.7502 12.25H14.5002ZM15.2502 11.5V12.25H16.0002H16.7502C16.7502 11.4216 16.0787 10.75 15.2502 10.75V11.5ZM9.50024 12.25H8.75024V13V13.75C9.57867 13.75 10.2502 13.0784 10.2502 12.25H9.50024ZM8.75024 13V12.25H8.00024H7.25024C7.25024 13.0784 7.92182 13.75 8.75024 13.75V13ZM8.00024 12.25H8.75024V11.5V10.75C7.92182 10.75 7.25024 11.4216 7.25024 12.25H8.00024ZM8.75024 11.5V12.25H9.50024H10.2502C10.2502 11.4216 9.57867 10.75 8.75024 10.75V11.5Z" fill="currentColor"></path>
+                </svg><div><strong>JOIN OUR DISCORD</strong><small>Community &amp; Support</small></div></a></div>
+<dl class="home__stats"><div><dt>SMP</dt><dd>Survival</dd></div><div><dt>SKYREALMS</dt><dd>Island adventures</dd></div><div><dt>1</dt><dd>Community</dd></div></dl></div>
+<div class="home__characters"><img class="home__woman" src="assets/blockbuster-island.png" alt="Floating survival island with a castle and waterfall"><div class="home__stay">PLAY<br>YOUR WAY</div><div class="home__fivem">MC</div></div></div></section>
+<section class="shop wrap" id="shop" aria-labelledby="shop-title"><div class="headline"><h2 id="shop-title">FEATURED PACKAGES</h2><b>BLOCKBUSTER MC</b></div><div class="modes" role="group" aria-label="Game mode"><button data-mode="SMP" aria-pressed="true"><img src="assets/blockbuster-logo.png" alt="BlockBuster SMP"></button><button data-mode="SkyRealms" aria-pressed="false"><img src="assets/skyrealms.png" alt="BlockBuster SkyRealms"></button></div><div class="shop-toolbar"><div class="filters" role="group" aria-label="Product categories"><button data-filter="all" aria-pressed="true">Featured</button><button data-filter="coins" aria-pressed="false">Coins</button><button data-filter="keys" aria-pressed="false">Crate keys</button><button data-filter="ranks" aria-pressed="false">Ranks</button></div><span class="catalog-label">SMP COLLECTION <span>↘</span></span></div><p id="category-note" class="category-note">Preview prices in USD. Products and amounts are examples, not live offers.</p><div class="product-grid" id="products" aria-live="polite"><p>Loading the collection…</p></div></section>
+<section id="compare" class="wrap feature"><div class="headline"><h2>RANK BENEFITS</h2><b>SMP</b></div><p>SMP permissions as of December 12, 2026 · Upgrade costs in Coins</p><div class="scrollbox" tabindex="0"><table><thead><tr><th>SMP</th><th><span aria-hidden="true" class="sprite s5"></span>Knight</th><th><span aria-hidden="true" class="sprite s6"></span>Lord</th><th><span aria-hidden="true" class="sprite s7"></span>Paladin</th><th><span aria-hidden="true" class="sprite s8"></span>Duke</th><th><span aria-hidden="true" class="sprite s9"></span>King</th></tr></thead><tbody><tr><th>Rank kit</th><td>Knight</td><td>Lord</td><td>Paladin</td><td>Duke</td><td>King</td></tr><tr><th>Homes</th><td>5</td><td>10</td><td>Unlimited</td><td>Unlimited</td><td>Unlimited</td></tr><tr><th>Vaults</th><td>3</td><td>5</td><td>8</td><td>10</td><td>10</td></tr><tr><th>/workbench</th><td>—</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><th>/enderchest</th><td>—</td><td>—</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><th>/fly</th><td>—</td><td>—</td><td>—</td><td>✓</td><td>✓</td></tr><tr><th>/heal</th><td>—</td><td>—</td><td>—</td><td>✓</td><td>✓</td></tr><tr><th>/repair</th><td>—</td><td>—</td><td>—</td><td>—</td><td>✓</td></tr><tr><th>In-game Coins</th><td>1,000</td><td>2,500</td><td>5,000</td><td>7,500</td><td>10,000</td></tr><tr><th>Upgrade from prior rank</th><td>—</td><td>1,500</td><td>2,500</td><td>2,500</td><td>2,500</td></tr><tr><th>Store · USD</th><td><button class="button primary" data-add="8" aria-label="Add Knight rank">$9.99 +</button></td><td><button class="button primary" data-add="9" aria-label="Add Lord rank">$24.99 +</button></td><td><button class="button primary" data-add="10" aria-label="Add Paladin rank">$49.99 +</button></td><td><button class="button primary" data-add="11" aria-label="Add Duke rank">$74.99 +</button></td><td><button class="button primary" data-add="12" aria-label="Add King rank">$99.99 +</button></td></tr></tbody></table></div></section><section id="recent" class="wrap feature"><div class="headline"><h2>RECENT PURCHASES</h2><b>THANK YOU</b></div><p>Recent payments from the store snapshot</p><div class="supporters"><section id="patrons" class="honor-wall"><div class="headline"><h2>PATRONS</h2><b>THANK YOU</b></div>
+<div class="scene" tabindex="0" aria-label="Chill_Lemon 3D skin. Drag or use arrow keys to rotate."><div class="model"></div></div>
+<div class="signature"><span class="sprite s13"></span>Chill_Lemon</div><p class="rotate-tip">Drag to rotate · Arrow keys</p></section><div class="feed"><article><img src="assets/head-_Kniaziowna.png" alt="" width="48" height="48"><strong>_Kniaziowna</strong></article><article><img src="assets/head-Chill_Lemon.png" alt="" width="48" height="48"><strong>Chill_Lemon</strong></article><article><img src="assets/head-corrupteevee.png" alt="" width="48" height="48"><strong>corrupteevee</strong></article><article><img src="assets/head-_Kniaziowna.png" alt="" width="48" height="48"><strong>_Kniaziowna</strong></article><article><img src="assets/head-_Kniaziowna.png" alt="" width="48" height="48"><strong>_Kniaziowna</strong></article></div></div></section><section class="community wrap"><div><p class="eyebrow">ONE NETWORK</p><h2>YOUR NEXT<br><em>GREAT STORY.</em></h2><p>Custom gear. Group boss fights. Jobs, levels and a world full of people to build with. There’s always another adventure around the corner.</p><a class="button discord" href="https://discord.gg/blockbustermc" target="_blank" rel="noopener">JOIN OUR DISCORD <span>↗</span></a></div><div class="community-features"><article><span>01</span><div><h3>MAKE YOUR MARK</h3><p>Start a survival base on SMP or turn a small SkyRealms island into a home above the clouds.</p></div></article><article><span>02</span><div><h3>TAKE ON THE CHALLENGE</h3><p>Team up for bosses, envoys, chat games and community events.</p></div></article><article><span>03</span><div><h3>PLAY YOUR WAY</h3><p>Discover custom equipment, cosmetics and tool skins that make your character yours.</p></div></article></div></section>
+<section id="voting" class="wrap feature destination"><div class="headline"><h2>VOTING</h2><b>MAKE IT COUNT</b></div><p>Vote once a day on each site with your exact in-game name. Every vote counts toward the next vote party.</p><div class="vote-stage"><aside><span class="sprite s14"></span><h3>VOTE PARTY</h3><p>Every 100 votes, the whole server celebrates.</p></aside><div class="vote-links"><a href="https://minecraft.buzz/vote/18673" target="_blank" rel="noopener"><span>01</span>Minecraft Buzz<strong>VOTE ↗</strong></a><a href="https://minecraft-mp.com/server/353251/vote/" target="_blank" rel="noopener"><span>02</span>Minecraft-MP<strong>VOTE ↗</strong></a><a href="https://minecraftbestservers.com/server-blockbustermc.6383/vote" target="_blank" rel="noopener"><span>03</span>Minecraft Best Servers<strong>VOTE ↗</strong></a><a href="https://minecraftservers.org/vote/682688" target="_blank" rel="noopener"><span>04</span>MinecraftServers.org<strong>VOTE ↗</strong></a><a href="https://www.planetminecraft.com/server/blockbustermc-6834968/vote/" target="_blank" rel="noopener"><span>05</span>Planet Minecraft<strong>VOTE ↗</strong></a></div></div></section><section id="features" class="wrap feature destination"><div class="headline"><h2>FEATURES</h2><b>EXPLORE THE NETWORK</b></div>
+<div class="portals"><a href="https://map.bloc.kz" target="_blank" rel="noopener"><span class="sprite s15"></span><strong>LIVE MAP ↗</strong><small>Explore the world from above.</small></a><a href="https://nickname.bloc.kz" target="_blank" rel="noopener"><span class="sprite s9"></span><strong>PERSONA EDITOR ↗</strong><small>Set your nickname online and keep it across BlockBusterMC servers.</small></a><a href="https://discord.gg/blockbustermc" target="_blank" rel="noopener"><span class="sprite s13"></span><strong>DISCORD ↗</strong><small>Find players, news and support.</small></a></div><section class="adventures" aria-labelledby="adventure-title">
+<h2 id="adventure-title">WAYS TO <em>PLAY</em></h2>
+<div class="adventure-grid">
+<article><span class="sprite s5"></span><small>01 / PVP</small><h3>MINIGAMES</h3><p>Race through five weapon levels in Gun Game across four custom maps. Open the minigames menu to join a match.</p><code>/minigames</code></article>
+<article><span class="sprite s4"></span><small>02 / EXPLORATION</small><h3>DUNGEONS</h3><p>Explore the Jungle Temple, delve into Pirate Cave or brave the Lava Chambers.</p><details><summary>Explore all eight dungeons</summary><ul><li>Jungle Temple</li><li>Pirate Cave</li><li>Eternal Fortress</li><li>Underwater Deep</li><li>Ancient Mirage</li><li>Lost Library</li><li>Haunted Mansion</li><li>Lava Chambers</li></ul></details></article>
+<article><span class="sprite s7"></span><small>03 / GROUP COMBAT</small><h3>BOSS FIGHTS</h3><p>Bring a team to face the Piglin Glutton. Dodge its charges and ground slams, watch for summoned minions and strike when it’s stunned.</p></article>
+<article><span class="sprite s13"></span><small>04 / PROGRESSION</small><h3>DAILY QUESTS</h3><p>Check today’s objectives and complete quests for player level XP. Pick up a job to earn money as you play.</p><code>/dailyquests</code></article>
+<article><span class="sprite s10"></span><small>05 / COMMUNITY</small><h3>SERVER EVENTS</h3><p>Hunt for envoy drops, compete in chat games and help the whole server reach its next 100-vote party.</p><a href="#voting">VOTE NOW ↗</a></article>
+<article><span class="sprite s14"></span><small>06 / SURVIVAL</small><h3>RESOURCE WORLD</h3><p>Gather materials for your next build in a separate mining world. It gets a fresh seed every month, so keep permanent builds in the main world.</p></article>
+</div></section><h2 class="commands">PERSONA <em>COMMANDS</em></h2><p>Use these commands in game to customize your profile. Available options depend on your unlocks.</p><div class="persona-list"><article><h3>Nickname</h3><p>Your nickname follows you between SMP and SkyRealms.</p><code>/nickname</code></article><article><h3>Chat color</h3><p>Pick a color for your messages.</p><code>/chatcolor</code></article><article><h3>Glow</h3><p>Change your glowing outline.</p><code>/glow</code></article><article><h3>Pins</h3><p>Browse and equip your unlocked pins.</p><code>/pins</code></article><article><h3>Tags</h3><p>Choose a tag to display with your name.</p><code>/tags</code></article><article><h3>Join messages</h3><p>Choose the message players see when you join.</p><code>/ajm gui</code></article></div></section><section class="faq wrap" id="faq"><div><p class="eyebrow">A LITTLE HELP BEFORE YOU PLAY</p><h2>GOOD<br>TO <em>KNOW.</em></h2><p>Need a hand? Our community is on Discord.</p></div><div class="faq-list"><details><summary>01 <span>Which Minecraft username should I use?</span></summary><p>Enter your exact in-game username. Java names use 3–16 letters, numbers or underscores. For Bedrock, include the leading dot shown in game, for example .Steve. This local preview only saves the name in your browser; it does not verify or sign into your account.</p></details><details><summary>02 <span>How do I get an SMP rank?</span></summary><p>Knight, Lord, Paladin, Duke and King can be added directly to your basket or purchased with Coins in the in-game shop. See the SMP comparison for rank benefits.</p></details><details><summary>03 <span>Can I make a purchase here?</span></summary><p>Not in this local preview. The basket lets you try the shopping flow, but no payment is taken and no items are delivered. Live prices, package contents and delivery will be connected through Tebex later.</p></details><details><summary>04 <span>How do I join BlockBusterMC?</span></summary><p>Java Edition: join play.bloc.kz on the latest version. Bedrock Edition: use play.bloc.kz with port 19132.</p></details></div></section>
+</main><footer class="wrap"><a href="#" class="wordmark"><span>BLOCK</span>BUSTER<small>MC</small></a><p>Made for your next adventure.<br><small>Not affiliated with Mojang or Microsoft.</small></p><a href="https://bloc.kz" target="_blank" rel="noopener">Server website ↗</a><a href="https://discord.gg/blockbustermc" target="_blank" rel="noopener">Support ↗</a><small>LOCAL DEVELOPMENT / 2026</small></footer>
+<dialog id="store-dialog" aria-labelledby="dialog-title"><header><div><p class="eyebrow">BLOCKBUSTERMC STORE</p><h2 id="dialog-title"></h2></div><button class="close" aria-label="Close dialog">✕</button></header><div id="dialog-body"></div></dialog><div id="toast" role="status"></div>
+</body></html>
+
+

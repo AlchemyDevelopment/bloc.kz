@@ -1,0 +1,221 @@
+[
+  {
+    "id": 5,
+    "group": "keys",
+    "name": "Rare Key",
+    "icon": "rare",
+    "cents": 199,
+    "mode": "SMP",
+    "sprite": 10
+  },
+  {
+    "id": 6,
+    "group": "keys",
+    "name": "Epic Key",
+    "icon": "epic",
+    "cents": 349,
+    "mode": "SMP",
+    "sprite": 11
+  },
+  {
+    "id": 7,
+    "group": "keys",
+    "name": "Superior Key",
+    "icon": "superior",
+    "cents": 499,
+    "mode": "SMP",
+    "sprite": 12
+  },
+  {
+    "id": 8,
+    "group": "ranks",
+    "name": "Knight",
+    "icon": "knight",
+    "cents": 999,
+    "mode": "SMP",
+    "coins": 1000,
+    "art": 0,
+    "sprite": 5
+  },
+  {
+    "id": 9,
+    "group": "ranks",
+    "name": "Lord",
+    "icon": "lord",
+    "cents": 2499,
+    "mode": "SMP",
+    "coins": 2500,
+    "art": 1,
+    "sprite": 6
+  },
+  {
+    "id": 10,
+    "group": "ranks",
+    "name": "Paladin",
+    "icon": "paladin",
+    "cents": 4999,
+    "mode": "SMP",
+    "coins": 5000,
+    "art": 2,
+    "sprite": 7
+  },
+  {
+    "id": 11,
+    "group": "ranks",
+    "name": "Duke",
+    "icon": "duke",
+    "cents": 7499,
+    "mode": "SMP",
+    "coins": 7500,
+    "art": 3,
+    "sprite": 8
+  },
+  {
+    "id": 12,
+    "group": "ranks",
+    "name": "King",
+    "icon": "king",
+    "cents": 9999,
+    "mode": "SMP",
+    "coins": 10000,
+    "art": 4,
+    "sprite": 9
+  },
+  {
+    "id": 105,
+    "group": "keys",
+    "name": "Rare Key",
+    "icon": "rare",
+    "cents": 199,
+    "mode": "SkyRealms",
+    "sprite": 10
+  },
+  {
+    "id": 106,
+    "group": "keys",
+    "name": "Epic Key",
+    "icon": "epic",
+    "cents": 349,
+    "mode": "SkyRealms",
+    "sprite": 11
+  },
+  {
+    "id": 107,
+    "group": "keys",
+    "name": "Superior Key",
+    "icon": "superior",
+    "cents": 499,
+    "mode": "SkyRealms",
+    "sprite": 12
+  },
+  {
+    "id": 21,
+    "mode": "SMP",
+    "group": "coins",
+    "name": "1,000 Coins",
+    "icon": "coin",
+    "cents": 999,
+    "total": 1000,
+    "art": 0,
+    "sprite": 0
+  },
+  {
+    "id": 22,
+    "mode": "SMP",
+    "group": "coins",
+    "name": "2,000 Coins (+250 Bonus)",
+    "icon": "coin",
+    "cents": 1999,
+    "total": 2250,
+    "art": 1,
+    "sprite": 1
+  },
+  {
+    "id": 23,
+    "mode": "SMP",
+    "group": "coins",
+    "name": "5,000 Coins (+500 Bonus)",
+    "icon": "coin",
+    "cents": 4999,
+    "total": 5500,
+    "art": 2,
+    "sprite": 2
+  },
+  {
+    "id": 24,
+    "mode": "SMP",
+    "group": "coins",
+    "name": "10,000 Coins (+2,000 Bonus)",
+    "icon": "coin",
+    "cents": 9999,
+    "total": 12000,
+    "art": 3,
+    "sprite": 3
+  },
+  {
+    "id": 25,
+    "mode": "SMP",
+    "group": "coins",
+    "name": "20,000 Coins (+5,000 Bonus)",
+    "icon": "coin",
+    "cents": 19999,
+    "total": 25000,
+    "art": 4,
+    "sprite": 4
+  },
+  {
+    "id": 121,
+    "mode": "SkyRealms",
+    "group": "coins",
+    "name": "1,000 Coins",
+    "icon": "coin",
+    "cents": 999,
+    "total": 1000,
+    "art": 0,
+    "sprite": 0
+  },
+  {
+    "id": 122,
+    "mode": "SkyRealms",
+    "group": "coins",
+    "name": "2,000 Coins (+250 Bonus)",
+    "icon": "coin",
+    "cents": 1999,
+    "total": 2250,
+    "art": 1,
+    "sprite": 1
+  },
+  {
+    "id": 123,
+    "mode": "SkyRealms",
+    "group": "coins",
+    "name": "5,000 Coins (+500 Bonus)",
+    "icon": "coin",
+    "cents": 4999,
+    "total": 5500,
+    "art": 2,
+    "sprite": 2
+  },
+  {
+    "id": 124,
+    "mode": "SkyRealms",
+    "group": "coins",
+    "name": "10,000 Coins (+2,000 Bonus)",
+    "icon": "coin",
+    "cents": 9999,
+    "total": 12000,
+    "art": 3,
+    "sprite": 3
+  },
+  {
+    "id": 125,
+    "mode": "SkyRealms",
+    "group": "coins",
+    "name": "20,000 Coins (+5,000 Bonus)",
+    "icon": "coin",
+    "cents": 19999,
+    "total": 25000,
+    "art": 4,
+    "sprite": 4
+  }
+]
