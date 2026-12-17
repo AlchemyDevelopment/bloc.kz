@@ -350,5 +350,5 @@ html{scroll-behavior:auto}.portals strong{font-size:clamp(24px,2.6vw,38px)}
 @media(max-width:1000px){.adventure-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.adventure-grid{grid-template-columns:1fr}.adventure-grid article{min-height:0;padding:22px}.adventure-grid .sprite{width:70px}.adventure-grid h3{margin-top:32px}.adventures{margin:48px 0}}
 
-.nav nav a.vote-link{color:#1b1104;background:linear-gradient(#ffc23d,#ff921f);padding:9px 14px;font-weight:700;clip-path:polygon(0 0,100% 0,100% 76%,91% 100%,0 100%);box-shadow:0 0 18px #ff921f66}.nav nav a.vote-link:hover{filter:brightness(1.1)}
+.nav nav a.vote-link{color:#fff;background:#f7861b;padding:9px 12px;clip-path:polygon(0 0,100% 0,100% 76%,91% 100%,0 100%)}.nav nav a.vote-link:hover{filter:brightness(1.1)}
 .portals>div{cursor:default}
